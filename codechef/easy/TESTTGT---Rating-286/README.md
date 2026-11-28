@@ -91,7 +91,7 @@ Australia scored a total of $200 + 300 = 500$ runs. India have also scored $500$
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T17:33:03.469Z  
+**Submitted:** 2026-11-28T17:33:25.393Z  
 
 ```java
 import java.util.*;
