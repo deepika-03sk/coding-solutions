@@ -53,7 +53,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-07T18:03:45.599Z  
+**Submitted:** 2026-11-30T17:47:25.548Z  
 
 ```java
 import java.util.Scanner;
