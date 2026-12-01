@@ -82,7 +82,7 @@ Charlie
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-01T17:02:33.920Z  
+**Submitted:** 2026-12-01T15:14:43.836Z  
 
 ```java
 import java.util.Scanner;
