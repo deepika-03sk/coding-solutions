@@ -31,7 +31,7 @@ Explanation: Since k is 1, the the green-colored path can be taken with a minimu
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T18:37:30.147Z  
+**Submitted:** 2026-12-06T18:39:37.957Z  
 
 ```java
 class Solution {
