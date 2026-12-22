@@ -39,9 +39,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.16 s  
+**Runtime:** 0.14 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T13:34:58.319Z  
+**Submitted:** 2026-12-22T15:28:38.395Z  
 
 ```java
 import java.util.*;
