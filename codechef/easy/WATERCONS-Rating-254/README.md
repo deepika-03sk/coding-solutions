@@ -51,7 +51,7 @@ YES
 **Language:** Java  
 **Runtime:** 0.15 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-18T17:00:20.234Z  
+**Submitted:** 2027-01-02T16:02:24.327Z  
 
 ```java
 import java.util.*;
